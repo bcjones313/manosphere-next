@@ -17,7 +17,7 @@ type SitemapContent = {
 };
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://themanosphere.com";
+  const baseUrl = "https://themanospherehq.com";
 
   const content =
     await client.fetch<SitemapContent>(

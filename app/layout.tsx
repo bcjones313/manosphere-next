@@ -5,7 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://themanosphere.com"),
+  metadataBase: new URL("https://themanospherehq.com"),
 
   title: {
     default: "The Manosphere | Men. Purpose. Culture. Reality.",

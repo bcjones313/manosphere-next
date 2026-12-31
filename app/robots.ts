@@ -15,6 +15,6 @@ export default function robots(): MetadataRoute.Robots {
         "/reset-password",
       ],
     },
-    sitemap: "https://themanosphere.com/sitemap.xml",
+    sitemap: "https://themanospherehq.com/sitemap.xml",
   };
 }
